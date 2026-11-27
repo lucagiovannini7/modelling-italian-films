@@ -1,0 +1,8 @@
+# core
+pandas>=2.0
+spacy>=3.7
+tqdm>=4.66
+
+# language models (install separately, they are not pip packages on PyPI by name)
+#   python -m spacy download en_core_web_sm
+#   python -m spacy download it_core_news_sm

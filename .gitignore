@@ -1,0 +1,34 @@
+# ---------------------------------------------------------------------------
+# Data. The raw inputs are 1.9 GB and every one of them is either downloadable
+# from its original source or regenerable by the notebooks, so none is tracked.
+# dh-2027/data/README.md says where each one comes from.
+# ---------------------------------------------------------------------------
+dh-2027/data/raw/
+dh-2027/data/interim/
+
+# The .jsonl copies duplicate the .csv deliverables byte for byte in content.
+dh-2027/data/processed/*.jsonl
+
+# The processed CSVs ARE tracked on purpose: with them, a reviewer can run
+# `python src/coefficient.py` straight after cloning, without downloading
+# GeoNames or installing spaCy. ~60 MB in total.
+!dh-2027/data/processed/*.csv
+
+# ---------------------------------------------------------------------------
+# Generated, transient, local
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.bak
+.venv/
+venv/
+
+# Editor and OS droppings
+desktop.ini
+.DS_Store
+Thumbs.db
+*~
+
+# Claude Code worktrees
+.claude/worktrees/
